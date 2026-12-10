@@ -9,6 +9,7 @@ The MONAN Model is managed by a scientific committee appointed by INPE's directo
 
 History
 ====
+- Version 1.4.6 - Implemented new variavle: 2-meter Relative humidity (rh2); Bug fixed on zgeo_isobaric variable. 
 - Version 1.4.5 - Implemented new variables: K-Index (rki), Lifted Index (rli), Showalter Index (rwi), Surface Convective Available Potential Energy (sfccape), Surface Convective Inhibition (sfccin), Mixed Layer Convective Available Potential Energy (mlcape), Mixed Layer Convective Inhibition (mlcin), and Potential Temperature interpolated to isobaric surfaces (theta). Corrected the Bunkers storm motion dynamics for the Southern Hemisphere in the calculation of storm-relative helicity (srh_0_1km and srh_0_3km).
 - Version 1.4.4 - Cold-Start Dynamics Substepping for numerical stabilization and conditional dynamic substepping during the first N full integration steps; option for compilation using a Cray compiler; fixed debug error for compilation using the Intel compiler and compilation flag adjustments for the GNU compiler.
 - Version 1.4.3-rc (Release Candidate) - This development contains further configuration for the pre-operational MONAN global 10km uniform resolution, adapted to run on the new CRAY supercomputer. It contains new tuning for the GF scheme and sets WSM6 as the default cloud microphysics parameterization. For this configuration, the namelist.atmosphere should be set to config_physics_suite = 'mesoscale_reference_monan'.
